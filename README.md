@@ -1,55 +1,100 @@
-<p><img src="showcase/portfolio.svg" width="100%" alt="Alex · Product motion and creator tools" /></p>
+<p align="center">
+  <img src="showcase/portfolio.svg" width="100%" alt="Alex — Design Engineer · Motion & AI Tools" />
+</p>
 
-I build product demos in Swift and write Python tools to screen creators, check subtitles and test social layouts.
+<p align="center">
+  <a href="https://github.com/Alexaaaocc/no-more-screen-recording"><b>No More Screen Recording</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Alexaaaocc/multilingual-vertical-video"><b>Vertical Motion</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Alexaaaocc/ai-growth-creative-skills"><b>Creative Review</b></a>
+</p>
 
-[产品动效](https://github.com/Alexaaaocc/product-demo-video) · [竖屏短片](https://github.com/Alexaaaocc/multilingual-vertical-video) · [达人筛选](https://github.com/Alexaaaocc/ai-growth-creative-skills/tree/main/skills/creator-screening-and-audit) · [社媒排版](https://github.com/Alexaaaocc/ai-growth-creative-skills/tree/main/skills/social-carousel-layout)
+<br/>
 
-## Product motion in Swift
+### 01 &nbsp; No More Screen Recording
+> Turn 1–3 reference screenshots or a rough capture into a deterministic `1080p60` product walkthrough in native macOS Swift — or repair an existing recording in Python without re-recording.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Alexaaaocc/product-demo-video/blob/main/examples/04_smart_inspector_tune.swift"><img src="https://raw.githubusercontent.com/Alexaaaocc/product-demo-video/13f89d552fd3b503bc6370ba4de9033e4b01c56b/demos/04_smart_inspector_tune.gif" width="100%" alt="A loupe moves across a coastal sunset and updates the sampled color and HEX value." /></a>
-      <br/><b>Sample a sunset</b><br/>
-      A 7 × 7 pixel sample drives the live swatch and hex value.<br/><br/>
-      <a href="https://github.com/Alexaaaocc/product-demo-video/blob/main/examples/04_smart_inspector_tune.swift">Pixel sampler ↗</a>
+      <a href="https://github.com/Alexaaaocc/no-more-screen-recording/blob/main/examples/04_smart_inspector_tune.swift">
+        <img src="showcase/01_live_pixel_sampler.gif" width="100%" alt="Live 7x7 pixel sampler loupe" />
+      </a>
+      <br/><br/>
+      <b>Live Pixel Sampler</b><br/>
+      <sub>7 × 7 sampling loupe with live swatch and HEX readout.</sub><br/>
+      <a href="https://github.com/Alexaaaocc/no-more-screen-recording/blob/main/examples/04_smart_inspector_tune.swift"><sub>Source ↗</sub></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Alexaaaocc/product-demo-video/blob/main/examples/07_canvas_brush_edit.swift"><img src="https://raw.githubusercontent.com/Alexaaaocc/product-demo-video/13f89d552fd3b503bc6370ba4de9033e4b01c56b/demos/07_canvas_brush_edit.gif" width="100%" alt="A brush marks a plant on a desk. A wipe reveals an amber lamp in the same spot." /></a>
-      <br/><b>Plant to lamp</b><br/>
-      The monitor stays fixed as the plant gives way to a lamp.<br/><br/>
-      <a href="https://github.com/Alexaaaocc/product-demo-video/blob/main/examples/07_canvas_brush_edit.swift">Brush mask ↗</a>
+      <a href="https://github.com/Alexaaaocc/no-more-screen-recording/blob/main/examples/07_canvas_brush_edit.swift">
+        <img src="showcase/02_brush_mask_replace.gif" width="100%" alt="Canvas brush mask and object swap" />
+      </a>
+      <br/><br/>
+      <b>Brush Mask &amp; Replace</b><br/>
+      <sub>In-place region edit with locked camera framing.</sub><br/>
+      <a href="https://github.com/Alexaaaocc/no-more-screen-recording/blob/main/examples/07_canvas_brush_edit.swift"><sub>Source ↗</sub></a>
     </td>
   </tr>
 </table>
 
-All eight demos share a [Swift renderer](https://github.com/Alexaaaocc/product-demo-video/blob/main/core/DemoEngine.swift). It draws the interface, moves the camera and exports 1080p video at 60 fps. I decode the MP4 to check the finished frames.
+<p>
+  <sub>Built on a single zero-dependency <a href="https://github.com/Alexaaaocc/no-more-screen-recording/blob/main/core/DemoEngine.swift">Swift engine</a> with continuous camera follow, synthesized stereo Foley, and decoded-frame verification.</sub><br/>
+  <a href="https://github.com/Alexaaaocc/no-more-screen-recording"><b>Explore all 8 studies ↗</b></a>
+</p>
 
-[**Browse all 8 demos**](https://github.com/Alexaaaocc/product-demo-video) · [Render your first clip on macOS](https://github.com/Alexaaaocc/product-demo-video#render-your-first-clip)
+<br/>
 
-## Four languages, 24 seconds
-
-I gave each language its own subject and layout. Every six-second loop follows the same rhythm, moving from the subject to a detail and back.
+### 02 &nbsp; Four Languages, One Rhythm
+> Four 6-second `9:16` motion studies (`EN` / `繁中` / `日本語` / `한국어`) sharing a single `60 fps` beat sheet, with automated SRT width &amp; reading-speed linting.
 
 <table>
   <tr>
-    <td width="25%" align="center"><a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/demos/vertical_en.gif"><img src="https://raw.githubusercontent.com/Alexaaaocc/multilingual-vertical-video/f25dee73a1c2593c0b164c577ffcdb03308a8fc4/demos/vertical_en.gif" width="100%" alt="English audio study with an animated orange waveform" /></a><br/><b>EN</b></td>
-    <td width="25%" align="center"><a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/demos/vertical_zhtw.gif"><img src="https://raw.githubusercontent.com/Alexaaaocc/multilingual-vertical-video/f25dee73a1c2593c0b164c577ffcdb03308a8fc4/demos/vertical_zhtw.gif" width="100%" alt="滑桿展示桌面改造前後的變化" /></a><br/><b>繁中</b></td>
-    <td width="25%" align="center"><a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/demos/vertical_ja.gif"><img src="https://raw.githubusercontent.com/Alexaaaocc/multilingual-vertical-video/f25dee73a1c2593c0b164c577ffcdb03308a8fc4/demos/vertical_ja.gif" width="100%" alt="レンズの断面を拡大して見る" /></a><br/><b>日本語</b></td>
-    <td width="25%" align="center"><a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/demos/vertical_ko.gif"><img src="https://raw.githubusercontent.com/Alexaaaocc/multilingual-vertical-video/f25dee73a1c2593c0b164c577ffcdb03308a8fc4/demos/vertical_ko.gif" width="100%" alt="향수병을 따라 움직이는 부드러운 빛" /></a><br/><b>한국어</b></td>
+    <td width="25%" align="center">
+      <a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/demos/vertical_en.gif">
+        <img src="https://raw.githubusercontent.com/Alexaaaocc/multilingual-vertical-video/f25dee73a1c2593c0b164c577ffcdb03308a8fc4/demos/vertical_en.gif" width="100%" alt="EN audio waveform study" />
+      </a>
+      <br/><sub><b>EN</b></sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/demos/vertical_zhtw.gif">
+        <img src="https://raw.githubusercontent.com/Alexaaaocc/multilingual-vertical-video/f25dee73a1c2593c0b164c577ffcdb03308a8fc4/demos/vertical_zhtw.gif" width="100%" alt="zh-TW desk comparison study" />
+      </a>
+      <br/><sub><b>繁中</b></sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/demos/vertical_ja.gif">
+        <img src="https://raw.githubusercontent.com/Alexaaaocc/multilingual-vertical-video/f25dee73a1c2593c0b164c577ffcdb03308a8fc4/demos/vertical_ja.gif" width="100%" alt="JA optical lens cutaway study" />
+      </a>
+      <br/><sub><b>日本語</b></sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/demos/vertical_ko.gif">
+        <img src="https://raw.githubusercontent.com/Alexaaaocc/multilingual-vertical-video/f25dee73a1c2593c0b164c577ffcdb03308a8fc4/demos/vertical_ko.gif" width="100%" alt="KO fragrance light study" />
+      </a>
+      <br/><sub><b>한국어</b></sub>
+    </td>
   </tr>
 </table>
 
-[**Build the 24-second reel**](https://github.com/Alexaaaocc/multilingual-vertical-video#render-on-macos) · [Inspect the beats](https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/examples/beats.csv) · [Check subtitle timing and reading speed](https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/scripts/lint_subtitles.py)
+<p>
+  <a href="https://github.com/Alexaaaocc/multilingual-vertical-video"><b>Build the 24s reel ↗</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/examples/beats.csv">Beats CSV</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/scripts/lint_subtitles.py">Subtitle linter</a>
+</p>
 
-## Creative review in Python
+<br/>
 
-**Would one viral clip convince you to hire a creator?** In this fictional shortlist, one post reached **420,000 views**. The creator’s median was **7,450 views**. I’d explore licensing that clip and hold off on commissioning a new video.
+### 03 &nbsp; Creative Review in Python
+> Zero-dependency Python scripts for pre-flight creative QA — separating outlier viral clips from repeatable creator ROI, and catching multilingual carousel overflow before launch.
 
-[Compare 8 creators](https://github.com/Alexaaaocc/ai-growth-creative-skills/blob/main/skills/creator-screening-and-audit/examples/creator_shortlist.csv) · [See the decision rules](https://github.com/Alexaaaocc/ai-growth-creative-skills/blob/main/skills/creator-screening-and-audit/SKILL.md) · [Review an 18-second rough cut](https://github.com/Alexaaaocc/ai-growth-creative-skills/blob/main/skills/creator-screening-and-audit/examples/script_cut_review_case.md)
+| Tool | What it catches | Entry |
+| :--- | :--- | :--- |
+| **Creator Screening** | Separates commissioning a creator from licensing a single viral hit (outlier-capped reach + historical backtest) | [Rules](https://github.com/Alexaaaocc/ai-growth-creative-skills/blob/main/skills/creator-screening-and-audit/SKILL.md) · [Sample CSV](https://github.com/Alexaaaocc/ai-growth-creative-skills/blob/main/skills/creator-screening-and-audit/examples/creator_shortlist.csv) |
+| **Carousel Layout Linter** | Missing locales, low contrast, text overflow, and platform UI collisions across `4:5` and `9:16` | [Rules](https://github.com/Alexaaaocc/ai-growth-creative-skills/blob/main/skills/social-carousel-layout/SKILL.md) · [Sample JSON](https://github.com/Alexaaaocc/ai-growth-creative-skills/blob/main/skills/social-carousel-layout/examples/product_launch_carousel.json) |
 
-**Will the copy fit on a phone?** I check five slides in English, German and Japanese at both 4:5 and 9:16. The script flags missing translations, low contrast and text that may overflow. I check the final line breaks in the artwork.
+<br/>
 
-[Inspect the layout data](https://github.com/Alexaaaocc/ai-growth-creative-skills/blob/main/skills/social-carousel-layout/examples/product_launch_carousel.json) · [Run both Python tools](https://github.com/Alexaaaocc/ai-growth-creative-skills)
-
-<sub>These studies use simulated interfaces, original demo artwork and fictional campaign data.</sub>
+<sub>All demos use original artwork, simulated interfaces, and fictional campaign data.</sub>
