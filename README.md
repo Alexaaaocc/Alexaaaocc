@@ -29,7 +29,7 @@ Practical **9:16 carousel and product ad templates** rendered natively in Swift 
   <a href="https://github.com/Alexaaaocc/multilingual-vertical-video"><img src="showcase/vertical_templates.gif" width="100%" alt="Four 9:16 ad templates rendered in English, Traditional Chinese, Japanese, and Korean." /></a>
 </p>
 
-<sub>Gallery (EN) · Walkthrough (繁體中文) · Compare (日本語) · Custom Swatch (한국어)</sub>
+<sub>Carousel (EN) · Walkthrough (繁體中文) · Compare (日本語) · Custom (한국어)</sub>
 
 [5 templates](https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/references/templates.md) · [Code your own layout](https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/references/custom-layout.md) · [Agent skill](https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/SKILL.md)
 

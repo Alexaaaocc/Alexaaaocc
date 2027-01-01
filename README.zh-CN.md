@@ -29,7 +29,7 @@
   <a href="https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/README.zh-CN.md"><img src="showcase/vertical_templates.gif" width="100%" alt="四套 9:16 广告模板分别以英文、繁體中文、日本語、한국어 渲染演示" /></a>
 </p>
 
-<sub>联动轮播 (EN) · 操作演示 (繁體中文) · 同图多风格 (日本語) · 自由换色 (한국어)</sub>
+<sub>多图轮播 (EN) · 交互演示 (繁體中文) · 前后对比 (日本語) · 质感色板 (한국어)</sub>
 
 [5 套模板](https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/references/templates.md) · [自定义版式](https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/references/custom-layout.md) · [Agent Skill](https://github.com/Alexaaaocc/multilingual-vertical-video/blob/main/SKILL.md)
 
